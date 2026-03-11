@@ -1,0 +1,22 @@
+# Upload folder (bukti transfer, dll)
+uploads/bukti/*
+!uploads/bukti/.gitkeep
+
+# Config sensitif (jangan upload password)
+# config/koneksi.php sudah aman (password kosong)
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# PHP logs
+*.log
+error_log
+
+# Node modules (kalau ada)
+node_modules/
